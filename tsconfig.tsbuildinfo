@@ -1,0 +1,1 @@
+{"root":["./src/app.ts","./src/server.ts","./src/app/controllers/books.controller.ts","./src/app/interfaces/books.interface.ts","./src/app/interfaces/borrow.interface.ts","./src/app/middlewear/asynchandler.ts","./src/app/middlewear/errorhandler.ts","./src/app/models/books.model.ts","./src/app/models/borrow.model.ts"],"version":"5.9.2"}
